@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">My Profile</div>
+
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HOME -->
+  <div class="container" id="home">
+    <div class="card">
+
+      <!-- Avatar Image -->
+      <img class="avatar" src="avatar/images/avatar.jpg" alt="My avatar">
+
+      <h1 class="name">រៀន កូដ</h1>
+      <p class="role">អ្នកកំពុងរៀន Frontend</p>
+
+      <p id="bio" class="bio">
+        សួស្តី! ខ្ញុំកំពុងរៀន HTML, CSS និង JavaScript។
+      </p>
+
+      <div class="btns">
+        <button id="btnHello">សួស្តី</button>
+        <button id="btnChange">ប្តូរអត្ថបទ</button>
+      </div>
+
+      <p class="hint">ចុចប៊ូតុងដើម្បីសាកល្បង JavaScript 👇</p>
+
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+      ខ្ញុំកំពុងរៀន HTML, CSS និង JavaScript ដើម្បីក្លាយជា Web Developer។
+      ខ្ញុំចូលចិត្តសាកល្បងបង្កើត Website តូចៗ និងរៀនរៀងរាល់ថ្ងៃ។
+    </p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+  <h2>Contact Me</h2>
+
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="ឈ្មោះ" />
+    <input type="email" id="email" placeholder="អ៊ីមែល" />
+    <textarea id="message" placeholder="សារ"></textarea>
+
+    <button type="submit">ផ្ញើសារ</button>
+    <p id="error" class="error"></p>
+  </form>
+</section>
+
+  <script src="script.js"></script>
+</body>
+</html>
